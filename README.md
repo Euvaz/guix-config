@@ -1,6 +1,8 @@
 # Guix Config
 
-This repository declares my laptop in [GNU Guix](https://guix.gnu.org/), from the bootloader to the desktop.
+This repository declared my laptop in [GNU Guix](https://guix.gnu.org/), from the bootloader to the desktop.
+I now run Artix Linux, configured in [dotfiles](https://github.com/Euvaz/dotfiles), so this configuration is no longer maintained.
+
 The system and home environments are written in Guile Scheme, so one command applies both, and Guix can roll back a bad change.
 
 ## Highlights
